@@ -1,3 +1,15 @@
+[1.0.3]
+
+- Prosody 13.0.7 to 13.0.8, an **important security release** (upstream advisory of 2026-11-25,
+  https://prosody.im/security/advisory_2026_8112eaa9/). It fixes, among others, confusion between hosts and components
+  when processing stanzas, data surviving a stream reset, access to password-protected rooms, room state changes by
+  non-moderators, a server-to-server policy bypass, limits on stanza size and child elements that could be passed, and
+  memory exhaustion through aborted HTTP requests. Upstream recommends that everybody upgrades.
+- The advisory's LDAP item (an empty password in bind mode) needs `mod_legacyauth` or another interface that accepts
+  empty passwords. This package does not enable `mod_legacyauth`.
+- Behaviour change upstream: by default, somebody who is not in a room and has no affiliation with it can no longer
+  query its message archive.
+
 [1.0.2]
 
 - Base image cloudron/base 6.0.0 to 6.0.1: Ubuntu security updates, including the removal of the compromised eMudhra emSign ECC Root CA - G3 from the trusted certificates.

@@ -7,9 +7,9 @@
 FROM docker.io/cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff292858e10d9d5768ee
 
 # Prosody STABLE point release, pinned exactly. The `prosody` package is the
-# stable line (currently 13.0.7); the `prosody-13.0` package is *nightly* builds
+# stable line (currently 13.0.8); the `prosody-13.0` package is *nightly* builds
 # of the 13.0 branch, which we deliberately avoid. Bump this pin to move versions.
-ARG PROSODY_VERSION=13.0.7-1~resolute2
+ARG PROSODY_VERSION=13.0.8-1~resolute1
 # Distro codename of the base image above (cloudron/base:6.0.1 = Ubuntu 26.04 resolute).
 ARG DISTRO=resolute
 
